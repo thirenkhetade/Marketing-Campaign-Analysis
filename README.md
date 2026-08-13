@@ -26,7 +26,7 @@ This project addresses the problem by analyzing campaign performance, customer b
 
 ---
 
-# 3. Technology Used and Why ML Model Was Not Used as the Final Solution
+# 3. Technology Used
 
 ## Technologies Used
 
